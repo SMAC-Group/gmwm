@@ -44,4 +44,4 @@ Suggests:
     imudata (>= 2.0.0)
 RoxygenNote: 6.1.1
 VignetteBuilder: knitr
-SystemRequirements: C++11
+SystemRequirements: C++14
